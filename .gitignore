@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Bases descargadas: pesadas. Solo se versiona el README de la carpeta.
+dataset/*
+!dataset/README.md
+
+# Resultados generados por main.py, salvo las particiones: todo el equipo
+# debe usar exactamente los mismos indices TRAIN/VAL/TEST.
+results/*
+!results/splits/
+/results
+
+/results_quick
+
+/docs/*.csv

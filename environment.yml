@@ -1,0 +1,27 @@
+# Entorno del Laboratorio 03.
+#
+#   conda env create -f environment.yml
+#   conda activate lab3_dl
+#
+# En Windows, el torch de PyPI ya es la version CPU.
+# tsai limita la version de torch: si cambia una, revisar la otra.
+name: lab3_dl
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      # Redes neuronales
+      - torch==2.15.0
+      - tsai==1.0.1          # FCN-1D de referencia
+      - fastdownload==0.0.8  # la trae tsai; la 0.0.9 no se puede importar en Windows
+      - optuna==5.1.0        # busqueda de hiperparametros
+      # Datos, metricas y figuras
+      - numpy==2.4.6
+      - pandas==3.1.2
+      - scikit-learn==1.7.2
+      - matplotlib==3.11.2
+      - pillow==13.0.0       # lectura de los .jpg de LFW
+      # Interfaz web
+      - streamlit==1.68.0
